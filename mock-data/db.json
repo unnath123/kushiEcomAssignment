@@ -1,0 +1,509 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Wireless Bluetooth Headphones",
+      "description": "Premium noise-cancelling wireless headphones with 30-hour battery life and superior sound quality.",
+      "price": 199.99,
+      "originalPrice": 249.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&h=800&fit=crop"
+      ],
+      "category": "electronics",
+      "brand": "SoundMax",
+      "rating": 4.5,
+      "reviewCount": 324,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "White", "type": "color" },
+        { "id": "v3", "name": "Color", "value": "Blue", "type": "color" }
+      ],
+      "features": ["Active Noise Cancellation", "30-hour battery", "Quick charge", "Comfortable fit"],
+      "shippingInfo": "Free shipping on orders over $50. Usually ships within 2-3 business days."
+    },
+    {
+      "id": "2",
+      "title": "Smart Fitness Watch",
+      "description": "Track your health and fitness with this advanced smartwatch featuring heart rate monitoring and GPS.",
+      "price": 299.99,
+      "originalPrice": 349.99,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800&h=800&fit=crop"
+      ],
+      "category": "electronics",
+      "brand": "FitTech",
+      "rating": 4.7,
+      "reviewCount": 892,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Size", "value": "40mm", "type": "size" },
+        { "id": "v2", "name": "Size", "value": "44mm", "type": "size" },
+        { "id": "v3", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v4", "name": "Color", "value": "Silver", "type": "color" }
+      ],
+      "features": ["Heart rate monitor", "GPS tracking", "Water resistant", "7-day battery"],
+      "shippingInfo": "Free shipping. Usually ships within 1-2 business days."
+    },
+    {
+      "id": "3",
+      "title": "Organic Cotton T-Shirt",
+      "description": "Comfortable and sustainable organic cotton t-shirt in various colors. Perfect for everyday wear.",
+      "price": 29.99,
+      "originalPrice": 39.99,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=800&h=800&fit=crop"
+      ],
+      "category": "clothing",
+      "brand": "EcoWear",
+      "rating": 4.3,
+      "reviewCount": 156,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Size", "value": "S", "type": "size" },
+        { "id": "v2", "name": "Size", "value": "M", "type": "size" },
+        { "id": "v3", "name": "Size", "value": "L", "type": "size" },
+        { "id": "v4", "name": "Size", "value": "XL", "type": "size" },
+        { "id": "v5", "name": "Color", "value": "White", "type": "color" },
+        { "id": "v6", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v7", "name": "Color", "value": "Navy", "type": "color" }
+      ],
+      "features": ["100% organic cotton", "Machine washable", "Sustainable", "Comfortable fit"],
+      "shippingInfo": "Free shipping on orders over $25. Usually ships within 3-5 business days."
+    },
+    {
+      "id": "4",
+      "title": "Leather Crossbody Bag",
+      "description": "Elegant genuine leather crossbody bag with adjustable strap and multiple compartments.",
+      "price": 89.99,
+      "originalPrice": 129.99,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&h=800&fit=crop"
+      ],
+      "category": "accessories",
+      "brand": "LeatherCraft",
+      "rating": 4.6,
+      "reviewCount": 278,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Brown", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v3", "name": "Color", "value": "Tan", "type": "color" }
+      ],
+      "features": ["Genuine leather", "Adjustable strap", "Multiple compartments", "Zipper closure"],
+      "shippingInfo": "Free shipping. Usually ships within 2-4 business days."
+    },
+    {
+      "id": "5",
+      "title": "Wireless Charging Pad",
+      "description": "Fast wireless charging pad compatible with all Qi-enabled devices. Sleek and compact design.",
+      "price": 24.99,
+      "originalPrice": 34.99,
+      "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c8?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c8?w=800&h=800&fit=crop"
+      ],
+      "category": "electronics",
+      "brand": "ChargeTech",
+      "rating": 4.4,
+      "reviewCount": 445,
+      "inStock": true,
+      "variants": [],
+      "features": ["Qi-compatible", "Fast charging", "LED indicator", "Compact design"],
+      "shippingInfo": "Free shipping. Usually ships within 1-2 business days."
+    },
+    {
+      "id": "6",
+      "title": "Running Shoes",
+      "description": "Lightweight running shoes with superior cushioning and breathable mesh upper.",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&h=800&fit=crop"
+      ],
+      "category": "shoes",
+      "brand": "RunFast",
+      "rating": 4.5,
+      "reviewCount": 623,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Size", "value": "7", "type": "size" },
+        { "id": "v2", "name": "Size", "value": "8", "type": "size" },
+        { "id": "v3", "name": "Size", "value": "9", "type": "size" },
+        { "id": "v4", "name": "Size", "value": "10", "type": "size" },
+        { "id": "v5", "name": "Size", "value": "11", "type": "size" },
+        { "id": "v6", "name": "Color", "value": "Black/White", "type": "color" },
+        { "id": "v7", "name": "Color", "value": "Blue/White", "type": "color" }
+      ],
+      "features": ["Lightweight", "Breathable mesh", "Superior cushioning", "Durable sole"],
+      "shippingInfo": "Free shipping. Usually ships within 2-3 business days."
+    },
+    {
+      "id": "7",
+      "title": "Stainless Steel Water Bottle",
+      "description": "Insulated stainless steel water bottle keeps drinks cold for 24 hours or hot for 12 hours.",
+      "price": 34.99,
+      "originalPrice": 44.99,
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&h=800&fit=crop"
+      ],
+      "category": "accessories",
+      "brand": "HydroLife",
+      "rating": 4.6,
+      "reviewCount": 389,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Size", "value": "500ml", "type": "size" },
+        { "id": "v2", "name": "Size", "value": "750ml", "type": "size" },
+        { "id": "v3", "name": "Size", "value": "1L", "type": "size" },
+        { "id": "v4", "name": "Color", "value": "Silver", "type": "color" },
+        { "id": "v5", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v6", "name": "Color", "value": "Blue", "type": "color" }
+      ],
+      "features": ["24h cold retention", "12h hot retention", "Leak-proof", "BPA-free"],
+      "shippingInfo": "Free shipping. Usually ships within 1-2 business days."
+    },
+    {
+      "id": "8",
+      "title": "Denim Jacket",
+      "description": "Classic denim jacket with a modern fit. Perfect for layering in any season.",
+      "price": 59.99,
+      "originalPrice": 79.99,
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&h=800&fit=crop"
+      ],
+      "category": "clothing",
+      "brand": "DenimCo",
+      "rating": 4.4,
+      "reviewCount": 201,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Size", "value": "S", "type": "size" },
+        { "id": "v2", "name": "Size", "value": "M", "type": "size" },
+        { "id": "v3", "name": "Size", "value": "L", "type": "size" },
+        { "id": "v4", "name": "Size", "value": "XL", "type": "size" }
+      ],
+      "features": ["Classic design", "Durable denim", "Comfortable fit", "Machine washable"],
+      "shippingInfo": "Free shipping on orders over $50. Usually ships within 3-5 business days."
+    },
+    {
+      "id": "9",
+      "title": "Portable Bluetooth Speaker",
+      "description": "Compact Bluetooth speaker with 360-degree sound and 12-hour battery life.",
+      "price": 49.99,
+      "originalPrice": 69.99,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&h=800&fit=crop"
+      ],
+      "category": "electronics",
+      "brand": "SoundMax",
+      "rating": 4.3,
+      "reviewCount": 567,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Blue", "type": "color" },
+        { "id": "v3", "name": "Color", "value": "Red", "type": "color" }
+      ],
+      "features": ["360-degree sound", "12-hour battery", "Water resistant", "Compact design"],
+      "shippingInfo": "Free shipping. Usually ships within 2-3 business days."
+    },
+    {
+      "id": "10",
+      "title": "Canvas Backpack",
+      "description": "Durable canvas backpack with laptop compartment and multiple pockets. Perfect for daily commute.",
+      "price": 44.99,
+      "originalPrice": 59.99,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop"
+      ],
+      "category": "accessories",
+      "brand": "PackPro",
+      "rating": 4.5,
+      "reviewCount": 312,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Navy", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v3", "name": "Color", "value": "Gray", "type": "color" }
+      ],
+      "features": ["Laptop compartment", "Multiple pockets", "Durable canvas", "Comfortable straps"],
+      "shippingInfo": "Free shipping. Usually ships within 2-4 business days."
+    },
+    {
+      "id": "11",
+      "title": "Yoga Mat",
+      "description": "Non-slip yoga mat with superior cushioning and alignment lines. Eco-friendly material.",
+      "price": 39.99,
+      "originalPrice": 54.99,
+      "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&h=800&fit=crop"
+      ],
+      "category": "sports",
+      "brand": "YogaLife",
+      "rating": 4.6,
+      "reviewCount": 478,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Purple", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Blue", "type": "color" },
+        { "id": "v3", "name": "Color", "value": "Pink", "type": "color" }
+      ],
+      "features": ["Non-slip surface", "Superior cushioning", "Alignment lines", "Eco-friendly"],
+      "shippingInfo": "Free shipping. Usually ships within 3-5 business days."
+    },
+    {
+      "id": "12",
+      "title": "Ceramic Coffee Mug Set",
+      "description": "Set of 4 handcrafted ceramic mugs. Perfect for your morning coffee or tea.",
+      "price": 24.99,
+      "originalPrice": 34.99,
+      "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&h=800&fit=crop"
+      ],
+      "category": "home",
+      "brand": "HomeStyle",
+      "rating": 4.4,
+      "reviewCount": 234,
+      "inStock": true,
+      "variants": [],
+      "features": ["Set of 4", "Handcrafted", "Dishwasher safe", "Microwave safe"],
+      "shippingInfo": "Free shipping on orders over $25. Usually ships within 2-3 business days."
+    },
+    {
+      "id": "13",
+      "title": "LED Desk Lamp",
+      "description": "Adjustable LED desk lamp with 5 brightness levels and color temperature control.",
+      "price": 54.99,
+      "originalPrice": 74.99,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&h=800&fit=crop"
+      ],
+      "category": "home",
+      "brand": "LightTech",
+      "rating": 4.5,
+      "reviewCount": 345,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "White", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Black", "type": "color" }
+      ],
+      "features": ["5 brightness levels", "Color temperature control", "Adjustable arm", "Energy efficient"],
+      "shippingInfo": "Free shipping. Usually ships within 1-2 business days."
+    },
+    {
+      "id": "14",
+      "title": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse with precision tracking and long battery life.",
+      "price": 29.99,
+      "originalPrice": 39.99,
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&h=800&fit=crop"
+      ],
+      "category": "electronics",
+      "brand": "TechMouse",
+      "rating": 4.4,
+      "reviewCount": 678,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "White", "type": "color" }
+      ],
+      "features": ["Ergonomic design", "Precision tracking", "Long battery life", "Wireless"],
+      "shippingInfo": "Free shipping. Usually ships within 1-2 business days."
+    },
+    {
+      "id": "15",
+      "title": "Cotton Bedding Set",
+      "description": "Soft 100% cotton bedding set includes duvet cover, pillowcases, and fitted sheet.",
+      "price": 69.99,
+      "originalPrice": 89.99,
+      "image": "https://images.unsplash.com/photo-1586105251261-72a756497a11?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1586105251261-72a756497a11?w=800&h=800&fit=crop"
+      ],
+      "category": "home",
+      "brand": "HomeStyle",
+      "rating": 4.5,
+      "reviewCount": 412,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Size", "value": "Twin", "type": "size" },
+        { "id": "v2", "name": "Size", "value": "Full", "type": "size" },
+        { "id": "v3", "name": "Size", "value": "Queen", "type": "size" },
+        { "id": "v4", "name": "Size", "value": "King", "type": "size" },
+        { "id": "v5", "name": "Color", "value": "White", "type": "color" },
+        { "id": "v6", "name": "Color", "value": "Gray", "type": "color" },
+        { "id": "v7", "name": "Color", "value": "Navy", "type": "color" }
+      ],
+      "features": ["100% cotton", "Machine washable", "Complete set", "Soft and comfortable"],
+      "shippingInfo": "Free shipping on orders over $50. Usually ships within 3-5 business days."
+    },
+    {
+      "id": "16",
+      "title": "Sunglasses",
+      "description": "Stylish UV-protection sunglasses with polarized lenses and lightweight frame.",
+      "price": 79.99,
+      "originalPrice": 119.99,
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&h=800&fit=crop"
+      ],
+      "category": "accessories",
+      "brand": "SunStyle",
+      "rating": 4.6,
+      "reviewCount": 289,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Black", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Brown", "type": "color" },
+        { "id": "v3", "name": "Color", "value": "Blue", "type": "color" }
+      ],
+      "features": ["UV protection", "Polarized lenses", "Lightweight frame", "Stylish design"],
+      "shippingInfo": "Free shipping. Usually ships within 2-3 business days."
+    },
+    {
+      "id": "17",
+      "title": "Resistance Bands Set",
+      "description": "Set of 5 resistance bands with different resistance levels. Perfect for home workouts.",
+      "price": 19.99,
+      "originalPrice": 29.99,
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=800&fit=crop"
+      ],
+      "category": "sports",
+      "brand": "FitPro",
+      "rating": 4.5,
+      "reviewCount": 567,
+      "inStock": true,
+      "variants": [],
+      "features": ["Set of 5 bands", "Different resistance levels", "Includes door anchor", "Portable"],
+      "shippingInfo": "Free shipping. Usually ships within 2-3 business days."
+    },
+    {
+      "id": "18",
+      "title": "Laptop Stand",
+      "description": "Adjustable aluminum laptop stand for better ergonomics and improved airflow.",
+      "price": 39.99,
+      "originalPrice": 54.99,
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800&h=800&fit=crop"
+      ],
+      "category": "electronics",
+      "brand": "DeskPro",
+      "rating": 4.4,
+      "reviewCount": 234,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "Silver", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Black", "type": "color" }
+      ],
+      "features": ["Adjustable height", "Aluminum construction", "Improved airflow", "Portable"],
+      "shippingInfo": "Free shipping. Usually ships within 1-2 business days."
+    },
+    {
+      "id": "19",
+      "title": "Aromatherapy Diffuser",
+      "description": "Ultrasonic aromatherapy diffuser with 7 color LED lights and auto-shutoff feature.",
+      "price": 34.99,
+      "originalPrice": 49.99,
+      "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800&h=800&fit=crop"
+      ],
+      "category": "home",
+      "brand": "ZenLife",
+      "rating": 4.5,
+      "reviewCount": 456,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Color", "value": "White", "type": "color" },
+        { "id": "v2", "name": "Color", "value": "Wood", "type": "color" }
+      ],
+      "features": ["Ultrasonic technology", "7 color LED lights", "Auto-shutoff", "Quiet operation"],
+      "shippingInfo": "Free shipping. Usually ships within 2-3 business days."
+    },
+    {
+      "id": "20",
+      "title": "Hiking Boots",
+      "description": "Waterproof hiking boots with superior traction and ankle support for outdoor adventures.",
+      "price": 119.99,
+      "originalPrice": 159.99,
+      "image": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=800&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&h=800&fit=crop"
+      ],
+      "category": "shoes",
+      "brand": "TrailMax",
+      "rating": 4.7,
+      "reviewCount": 789,
+      "inStock": true,
+      "variants": [
+        { "id": "v1", "name": "Size", "value": "7", "type": "size" },
+        { "id": "v2", "name": "Size", "value": "8", "type": "size" },
+        { "id": "v3", "name": "Size", "value": "9", "type": "size" },
+        { "id": "v4", "name": "Size", "value": "10", "type": "size" },
+        { "id": "v5", "name": "Size", "value": "11", "type": "size" },
+        { "id": "v6", "name": "Color", "value": "Brown", "type": "color" },
+        { "id": "v7", "name": "Color", "value": "Black", "type": "color" }
+      ],
+      "features": ["Waterproof", "Superior traction", "Ankle support", "Durable construction"],
+      "shippingInfo": "Free shipping. Usually ships within 2-4 business days."
+    }
+  ],
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    {
+      "id": "clothing",
+      "name": "Clothing",
+      "slug": "clothing"
+    },
+    {
+      "id": "shoes",
+      "name": "Shoes",
+      "slug": "shoes"
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories",
+      "slug": "accessories"
+    },
+    {
+      "id": "home",
+      "name": "Home & Living",
+      "slug": "home"
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Fitness",
+      "slug": "sports"
+    }
+  ]
+}
+
